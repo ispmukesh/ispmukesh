@@ -2,12 +2,12 @@ I’m a Cyber Security learning student with a strong passion for ethical hackin
 
 Currently focused on:
 
--> Ethical Hacking & Penetration Testing
+🛡️ Ethical Hacking & Penetration Testing
 
--> Network & Web Application Security
+🌐 Network & Web Application Security
 
--> Threat Analysis & Security Fundamentals
+🧠 Threat Analysis & Security Fundamentals
 
-->  Linux, Networking, and Security Tools
+🐧 Linux, Networking, and Security Tools
 
 I believe in continuous learning, hands-on practice, and responsible disclosure. This GitHub is a space where I document my learning journey, labs, scripts, notes, and security-related projects as I grow toward becoming a professional ethical hacker.
