@@ -1,16 +1,13 @@
-## Hi there 👋
+I’m a Cyber Security learning student with a strong passion for ethical hacking, penetration testing, and defensive security. I enjoy exploring how systems work, identifying vulnerabilities, and learning how to secure networks, applications, and infrastructure against real-world threats.
 
-<!--
-**ispmukesh/ispmukesh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Currently focused on:
 
-Here are some ideas to get you started:
+-> Ethical Hacking & Penetration Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-> Network & Web Application Security
+
+-> Threat Analysis & Security Fundamentals
+
+->  Linux, Networking, and Security Tools
+
+I believe in continuous learning, hands-on practice, and responsible disclosure. This GitHub is a space where I document my learning journey, labs, scripts, notes, and security-related projects as I grow toward becoming a professional ethical hacker.
